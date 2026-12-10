@@ -20,6 +20,18 @@ Winc 编辑器的四套内置配色移植到 OpenIDEA。配色取自 [DEEIX-AI/W
 
 四套配色的正文对比度不低于 7:1，语法色按 OKLCH 保持明度一致、色相分明；Git 新增用偏青绿、删除用偏橙红、冲突用品红。
 
+## 代码颜色示例
+
+主题设置完成后（**Settings › Appearance & Behavior › Appearance** 里选 Winc 主题，**Settings › Editor › Color Scheme** 里选对应方案）的实际显示效果，四套如下：
+
+| 夜航 Night | 远山 Slate |
+| --- | --- |
+| ![Winc 夜航代码颜色](preview/winc-night.svg) | ![Winc 远山代码颜色](preview/winc-slate.svg) |
+| **晴昼 Day** | **宣纸 Paper** |
+| ![Winc 晴昼代码颜色](preview/winc-day.svg) | ![Winc 宣纸代码颜色](preview/winc-paper.svg) |
+
+示例为同一段 Java 代码：注解与 doc 标签暖黄、关键字橙、类型青、函数蓝、字符串绿；局部变量与参数用正文色（0.2.720 起），实例字段与注解属性名保留调色板的粉色。图中色值均直接取自 `themes/*.scheme.json` 与 `*.theme.json`。
+
 ## 文件结构
 
 ```
@@ -28,6 +40,14 @@ openidea-winc-themes/
 ├── README.md
 ├── LICENSE
 ├── .gitignore
+├── icons/
+│   ├── icon.svg                # 浅色 UI 插件图标
+│   └── icon_dark.svg           # 深色 UI 插件图标
+├── preview/
+│   ├── winc-night.svg          # 夜航 · 代码颜色示例
+│   ├── winc-slate.svg          # 远山 · 代码颜色示例
+│   ├── winc-day.svg            # 晴昼 · 代码颜色示例
+│   └── winc-paper.svg          # 宣纸 · 代码颜色示例
 └── themes/
     ├── winc-night.theme.json     # 夜航 · 界面配色
     ├── winc-night.scheme.json    # 夜航 · 编辑器配色方案

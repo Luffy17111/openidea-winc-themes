@@ -1,0 +1,24 @@
+id = "winc.themes"
+name = "Winc Themes"
+version = "0.2.719"
+description = "Winc editor's four signature palettes (Night, Slate, Day, Paper) ported to OpenIDEA."
+authors = ["DEEIX-AI", "OpenIDEA Winc port"]
+license = "GPL-3.0-only"
+engines.openidea = "^1.0"
+categories = ["themes"]
+
+[[contributes.themes]]
+path = "themes/winc-night.theme.json"
+editor-scheme = "themes/winc-night.scheme.json"
+
+[[contributes.themes]]
+path = "themes/winc-slate.theme.json"
+editor-scheme = "themes/winc-slate.scheme.json"
+
+[[contributes.themes]]
+path = "themes/winc-day.theme.json"
+editor-scheme = "themes/winc-day.scheme.json"
+
+[[contributes.themes]]
+path = "themes/winc-paper.theme.json"
+editor-scheme = "themes/winc-paper.scheme.json"

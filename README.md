@@ -61,12 +61,6 @@ Winc 的基础 token 与 OpenIDEA token 的对应关系：
 
 透明度、悬停态、选中态、标签页、差异底色等派生色均按 Winc `Palette::build()` 的叠色比例计算，不使用近似值。
 
-## Credits
-
-- 原始配色与派生规则：[DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc)
-- 插件结构参考：[haohaaaa/openidea-bluloco-light](https://github.com/haohaaaa/openidea-bluloco-light)
-- 移植：OpenIDEA Winc port
-
 ## License
 
 GPL-3.0-or-later，与上游 Winc 一致。详见 [LICENSE](LICENSE)。

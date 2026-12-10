@@ -37,7 +37,7 @@
     "--accent": "#78aef2",
     "--fg-on-accent": "#ffffff",
     "--link": "#78aef2",
-    "--link-hover": "#eff5fd",
+    "--link-hover": "#88b8f4",
     "--focus-ring-soft": "#78aef280",
     "--chart-series": "#d898e0",
     "--chart-series-secondary": "#eb7f6c",

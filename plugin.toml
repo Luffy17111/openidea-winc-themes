@@ -3,7 +3,7 @@ name = "Winc Themes"
 version = "0.2.719"
 description = "Winc editor's four signature palettes (Night, Slate, Day, Paper) ported to OpenIDEA."
 authors = ["DEEIX-AI", "OpenIDEA Winc port"]
-license = "GPL-3.0-only"
+license = "GPL-3.0-or-later"
 engines.openidea = "^1.0"
 categories = ["themes"]
 

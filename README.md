@@ -67,4 +67,4 @@ Winc 的基础 token 与 OpenIDEA token 的对应关系：
 
 ## License
 
-GPL-3.0-only，与上游 Winc 一致。详见 [LICENSE](LICENSE)。
+GPL-3.0-or-later，与上游 Winc 一致。详见 [LICENSE](LICENSE)。

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="t d">
+  <title id="t">Winc Themes</title>
+  <desc id="d">A flat deep-blue rounded square with a geometric white w above a four-colour bar for the Night, Slate, Day and Paper palettes, tuned for dark UI.</desc>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#1549c9"/>
+  <path d="M18 18 L25 36 L32 24 L39 36 L46 18" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="14" y="45" width="9" height="5" rx="2.5" fill="#0d0f13"/>
+  <rect x="23" y="45" width="9" height="5" rx="2.5" fill="#2b3340"/>
+  <rect x="32" y="45" width="9" height="5" rx="2.5" fill="#ffffff"/>
+  <rect x="41" y="45" width="9" height="5" rx="2.5" fill="#e6dcc6"/>
+</svg>

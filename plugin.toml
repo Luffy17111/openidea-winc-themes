@@ -1,11 +1,14 @@
 id = "winc.themes"
 name = "Winc Themes"
-version = "0.2.719"
+version = "0.2.720"
 description = "Winc editor's four signature palettes (Night, Slate, Day, Paper) ported to OpenIDEA."
 authors = ["DEEIX-AI", "OpenIDEA Winc port"]
 license = "GPL-3.0-or-later"
-engines.openidea = "^1.0"
+change-notes = "0.2.720 — Local variables and parameters now use the editor foreground colour like Winc's own lexer (property names and annotation attributes keep the palette pink); added plugin icon for light and dark UI."
+engines.openidea = "^1.2"
 categories = ["themes"]
+icon = "icons/icon.svg"
+icon-dark = "icons/icon_dark.svg"
 
 [[contributes.themes]]
 path = "themes/winc-night.theme.json"

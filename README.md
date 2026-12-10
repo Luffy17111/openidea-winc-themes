@@ -1,5 +1,7 @@
 # Winc Themes for OpenIDEA
 
+> **非官方移植声明**：本插件为社区移植作品，与 [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) 官方无关联。配色方案的著作权归原作者所有，本项目仅将其移植为 OpenIDEA 主题格式，不主张任何原始权利。
+
 Winc 编辑器的四套内置配色移植到 OpenIDEA。配色取自 [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) 官方源码 `crates/winc-app/src/theme/winc.rs`，并依照其 `Palette::build()` 规则派生出完整的界面与语法颜色。
 
 ## 主题

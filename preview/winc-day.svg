@@ -1,65 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="886" height="634" viewBox="0 0 886 634">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="674" viewBox="0 0 760 674">
 <rect width="100%" height="100%" fill="#fbfbfc"/>
 <rect width="100%" height="30" fill="#e9ebef"/>
-<text x="16" y="20" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#24272e">Winc 晴昼 (Day) · StRadarRainController.java</text>
+<text x="16" y="20" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#24272e">Winc 晴昼 (Day) · main.rs</text>
 <g font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13">
-<text x="56" y="57" xml:space="preserve"><tspan fill="#6b717d">/*</tspan><tspan>*</tspan></text>
+<text x="56" y="57" xml:space="preserve"><tspan fill="#6b717d">//! Example config service.</tspan></text>
 <text x="46" y="57" text-anchor="end" fill="#a4aab5">1</text>
-<text x="56" y="77" xml:space="preserve"><tspan> </tspan><tspan>*</tspan><tspan> </tspan><tspan>雷</tspan><tspan>达</tspan><tspan>降</tspan><tspan>雨</tspan><tspan>数</tspan><tspan>据</tspan></text>
+<text x="56" y="77" xml:space="preserve"></text>
 <text x="46" y="77" text-anchor="end" fill="#a4aab5">2</text>
-<text x="56" y="97" xml:space="preserve"><tspan> </tspan><tspan>*</tspan></text>
+<text x="56" y="97" xml:space="preserve"><tspan fill="#6b717d">/// Creates an app config.</tspan></text>
 <text x="46" y="97" text-anchor="end" fill="#a4aab5">3</text>
-<text x="56" y="117" xml:space="preserve"><tspan> </tspan><tspan>*</tspan><tspan> </tspan><tspan fill="#574504">@author</tspan><tspan> </tspan><tspan>huanghao</tspan></text>
+<text x="56" y="117" xml:space="preserve"><tspan fill="#6b717d">///</tspan></text>
 <text x="46" y="117" text-anchor="end" fill="#a4aab5">4</text>
-<text x="56" y="137" xml:space="preserve"><tspan> </tspan><tspan>*</tspan><tspan> </tspan><tspan fill="#574504">@date</tspan><tspan> </tspan><tspan>2026</tspan><tspan>-</tspan><tspan>10</tspan><tspan>-</tspan><tspan>19</tspan><tspan> </tspan><tspan>10</tspan><tspan>:</tspan><tspan>12</tspan><tspan>:</tspan><tspan>35</tspan></text>
+<text x="56" y="137" xml:space="preserve"><tspan fill="#6b717d">/// </tspan><tspan fill="#574504"># Errors</tspan></text>
 <text x="46" y="137" text-anchor="end" fill="#a4aab5">5</text>
-<text x="56" y="157" xml:space="preserve"><tspan> </tspan><tspan fill="#6b717d">*/</tspan></text>
+<text x="56" y="157" xml:space="preserve"><tspan fill="#6b717d">/// Returns </tspan><tspan fill="#574504">[`ConfigError`]</tspan><tspan fill="#6b717d"> when </tspan><tspan fill="#5c6370">`retries`</tspan><tspan fill="#6b717d"> is negative.</tspan></text>
 <text x="46" y="157" text-anchor="end" fill="#a4aab5">6</text>
-<text x="56" y="177" xml:space="preserve"><tspan fill="#574504">@RestController</tspan></text>
+<text x="56" y="177" xml:space="preserve"><tspan fill="#574504">#[derive</tspan><tspan fill="#8e3fb0">(</tspan><tspan fill="#156686">Debug</tspan><tspan fill="#9aa0ab">, </tspan><tspan fill="#156686">Clone</tspan><tspan fill="#8e3fb0">)</tspan><tspan fill="#574504">]</tspan></text>
 <text x="46" y="177" text-anchor="end" fill="#a4aab5">7</text>
-<text x="56" y="197" xml:space="preserve"><tspan fill="#574504">@RequiredArgsConstructor</tspan></text>
+<text x="56" y="197" xml:space="preserve"><tspan fill="#a43e3a">pub</tspan><tspan> </tspan><tspan fill="#a43e3a">struct</tspan><tspan> </tspan><tspan fill="#156686">AppConfig</tspan><tspan> </tspan><tspan fill="#0f7480">{</tspan></text>
 <text x="46" y="197" text-anchor="end" fill="#a4aab5">8</text>
-<text x="56" y="217" xml:space="preserve"><tspan fill="#574504">@RequestMapping</tspan><tspan fill="#9aa0ab">(</tspan><tspan fill="#1d691a">"/stRadarRain"</tspan><tspan fill="#9aa0ab">)</tspan></text>
+<text x="56" y="217" xml:space="preserve"><tspan>    </tspan><tspan fill="#6b717d">/// Human-readable name.</tspan></text>
 <text x="46" y="217" text-anchor="end" fill="#a4aab5">9</text>
-<text x="56" y="237" xml:space="preserve"><tspan fill="#574504">@Tag</tspan><tspan fill="#9aa0ab">(</tspan><tspan fill="#7e2166">name</tspan><tspan> </tspan><tspan fill="#9aa0ab">=</tspan><tspan> </tspan><tspan fill="#1d691a">"水库电站数据"</tspan><tspan fill="#9aa0ab">)</tspan></text>
+<text x="56" y="237" xml:space="preserve"><tspan>    </tspan><tspan fill="#a43e3a">pub</tspan><tspan> </tspan><tspan fill="#7e2166">name</tspan><tspan fill="#9aa0ab">:</tspan><tspan> </tspan><tspan fill="#156686">String</tspan><tspan fill="#9aa0ab">,</tspan></text>
 <text x="46" y="237" text-anchor="end" fill="#a4aab5">10</text>
-<text x="56" y="257" xml:space="preserve"><tspan fill="#a43e3a">public</tspan><tspan> </tspan><tspan fill="#a43e3a">class</tspan><tspan> </tspan><tspan fill="#156686">StRadarRainController</tspan><tspan> </tspan><tspan fill="#9aa0ab">{</tspan></text>
+<text x="56" y="257" xml:space="preserve"><tspan>    </tspan><tspan fill="#6b717d">/// Max retry count.</tspan></text>
 <text x="46" y="257" text-anchor="end" fill="#a4aab5">11</text>
-<text x="56" y="277" xml:space="preserve"></text>
+<text x="56" y="277" xml:space="preserve"><tspan>    </tspan><tspan fill="#a43e3a">pub</tspan><tspan> </tspan><tspan fill="#7e2166">retries</tspan><tspan fill="#9aa0ab">:</tspan><tspan> </tspan><tspan fill="#156686">i32</tspan><tspan fill="#9aa0ab">,</tspan></text>
 <text x="46" y="277" text-anchor="end" fill="#a4aab5">12</text>
-<text x="56" y="297" xml:space="preserve"><tspan>    </tspan><tspan fill="#a43e3a">private</tspan><tspan> </tspan><tspan fill="#a43e3a">final</tspan><tspan> </tspan><tspan fill="#156686">StRadarRainService</tspan><tspan> </tspan><tspan fill="#7e2166">stRadarRainService</tspan><tspan fill="#9aa0ab">;</tspan></text>
+<text x="56" y="297" xml:space="preserve"><tspan fill="#0f7480">}</tspan></text>
 <text x="46" y="297" text-anchor="end" fill="#a4aab5">13</text>
 <text x="56" y="317" xml:space="preserve"></text>
 <text x="46" y="317" text-anchor="end" fill="#a4aab5">14</text>
-<text x="56" y="337" xml:space="preserve"><tspan>    </tspan><tspan fill="#6b717d">/*</tspan><tspan>*</tspan></text>
+<text x="56" y="337" xml:space="preserve"><tspan fill="#574504">#[serde</tspan><tspan fill="#8e3fb0">(</tspan><tspan fill="#7e2166">rename_all</tspan><tspan> </tspan><tspan fill="#9aa0ab">= </tspan><tspan fill="#1d691a">"camelCase"</tspan><tspan fill="#8e3fb0">)</tspan><tspan fill="#574504">]</tspan></text>
 <text x="46" y="337" text-anchor="end" fill="#a4aab5">15</text>
-<text x="56" y="357" xml:space="preserve"><tspan>     </tspan><tspan>*</tspan><tspan> </tspan><tspan>雷</tspan><tspan>达</tspan><tspan>降</tspan><tspan>雨</tspan><tspan>历</tspan><tspan>史</tspan><tspan>数</tspan><tspan>据</tspan></text>
+<text x="56" y="357" xml:space="preserve"><tspan fill="#a43e3a">impl</tspan><tspan> </tspan><tspan fill="#156686">AppConfig</tspan><tspan> </tspan><tspan fill="#0f7480">{</tspan></text>
 <text x="46" y="357" text-anchor="end" fill="#a4aab5">16</text>
-<text x="56" y="377" xml:space="preserve"><tspan>     </tspan><tspan>*</tspan><tspan> </tspan><tspan fill="#574504">@return</tspan></text>
+<text x="56" y="377" xml:space="preserve"><tspan>    </tspan><tspan fill="#a43e3a">pub</tspan><tspan> </tspan><tspan fill="#a43e3a">fn</tspan><tspan> </tspan><tspan fill="#0a59ca">new</tspan><tspan fill="#2563c9">(</tspan><tspan fill="#24272e">name</tspan><tspan fill="#9aa0ab">:</tspan><tspan> </tspan><tspan fill="#9aa0ab">&amp;</tspan><tspan fill="#156686">str</tspan><tspan fill="#9aa0ab">,</tspan><tspan> </tspan><tspan fill="#24272e">retries</tspan><tspan fill="#9aa0ab">:</tspan><tspan> </tspan><tspan fill="#156686">i32</tspan><tspan fill="#9aa0ab">,</tspan><tspan> </tspan><tspan fill="#24272e">verbose</tspan><tspan fill="#9aa0ab">:</tspan><tspan> </tspan><tspan fill="#156686">bool</tspan><tspan fill="#2563c9">)</tspan><tspan> </tspan><tspan fill="#9aa0ab">-&gt;</tspan><tspan> </tspan><tspan fill="#156686">Result</tspan><tspan fill="#2563c9">&lt;</tspan><tspan fill="#a43e3a">Self</tspan><tspan fill="#9aa0ab">,</tspan><tspan> </tspan><tspan fill="#156686">ConfigError</tspan><tspan fill="#2563c9">&gt;</tspan><tspan fill="#0f7480">{</tspan></text>
 <text x="46" y="377" text-anchor="end" fill="#a4aab5">17</text>
-<text x="56" y="397" xml:space="preserve"><tspan>     </tspan><tspan fill="#6b717d">*/</tspan></text>
+<text x="56" y="397" xml:space="preserve"><tspan>        </tspan><tspan fill="#a43e3a">if</tspan><tspan> </tspan><tspan fill="#24272e">retries</tspan><tspan> </tspan><tspan fill="#9aa0ab">&lt;</tspan><tspan> </tspan><tspan fill="#58309d">0</tspan><tspan> </tspan><tspan fill="#0f7480">{</tspan></text>
 <text x="46" y="397" text-anchor="end" fill="#a4aab5">18</text>
-<text x="56" y="417" xml:space="preserve"><tspan>    </tspan><tspan fill="#574504">@Operation</tspan><tspan fill="#9aa0ab">(</tspan><tspan fill="#7e2166">summary</tspan><tspan> </tspan><tspan fill="#9aa0ab">=</tspan><tspan> </tspan><tspan fill="#1d691a">"雷达降雨历史数据"</tspan><tspan fill="#9aa0ab">,</tspan><tspan> </tspan><tspan fill="#7e2166">description</tspan><tspan> </tspan><tspan fill="#9aa0ab">=</tspan><tspan> </tspan><tspan fill="#1d691a">"雷达降雨历史数据"</tspan><tspan fill="#9aa0ab">)</tspan></text>
+<text x="56" y="417" xml:space="preserve"><tspan>            </tspan><tspan fill="#6b717d">// </tspan><tspan fill="#9a6200">TODO</tspan><tspan fill="#6b717d">: unified error codes</tspan></text>
 <text x="46" y="417" text-anchor="end" fill="#a4aab5">19</text>
-<text x="56" y="437" xml:space="preserve"><tspan>    </tspan><tspan fill="#574504">@PostMapping</tspan><tspan fill="#9aa0ab">(</tspan><tspan fill="#1d691a">"/history"</tspan><tspan fill="#9aa0ab">)</tspan></text>
+<text x="56" y="437" xml:space="preserve"><tspan>            </tspan><tspan fill="#a43e3a">return</tspan><tspan> </tspan><tspan fill="#156686">Err</tspan><tspan fill="#2563c9">(</tspan><tspan fill="#156686">ConfigError</tspan><tspan fill="#9aa0ab">::</tspan><tspan fill="#0a59ca">Invalid</tspan><tspan fill="#2563c9">(</tspan><tspan fill="#1d691a">"retries &gt;= 0"</tspan><tspan fill="#2563c9">)</tspan><tspan fill="#2563c9">)</tspan><tspan fill="#9aa0ab">;</tspan></text>
 <text x="46" y="437" text-anchor="end" fill="#a4aab5">20</text>
-<text x="56" y="457" xml:space="preserve"><tspan>    </tspan><tspan fill="#a43e3a">public</tspan><tspan> </tspan><tspan fill="#156686">R</tspan><tspan fill="#9aa0ab">&lt;</tspan><tspan fill="#156686">List</tspan><tspan fill="#9aa0ab">&lt;</tspan><tspan fill="#156686">StRadarRain</tspan><tspan fill="#9aa0ab">&gt;</tspan><tspan fill="#9aa0ab">&gt;</tspan><tspan> </tspan><tspan fill="#0a59ca">getHistory</tspan><tspan fill="#9aa0ab">(</tspan><tspan fill="#574504">@RequestBody</tspan><tspan> </tspan><tspan fill="#156686">StRadarRainHisDataDto</tspan><tspan> </tspan><tspan fill="#24272e">stRadarRainHisDataDto</tspan><tspan fill="#9aa0ab">)</tspan><tspan> </tspan><tspan fill="#9aa0ab">{</tspan></text>
+<text x="56" y="457" xml:space="preserve"><tspan>        </tspan><tspan fill="#0f7480">}</tspan></text>
 <text x="46" y="457" text-anchor="end" fill="#a4aab5">21</text>
-<text x="56" y="477" xml:space="preserve"><tspan>        </tspan><tspan fill="#156686">LambdaQueryWrapper</tspan><tspan fill="#9aa0ab">&lt;</tspan><tspan fill="#156686">StRadarRain</tspan><tspan fill="#9aa0ab">&gt;</tspan><tspan> </tspan><tspan fill="#24272e">lambdaQuery</tspan><tspan> </tspan><tspan fill="#9aa0ab">=</tspan><tspan> </tspan><tspan fill="#156686">Wrappers</tspan><tspan fill="#9aa0ab">.</tspan><tspan fill="#0a59ca">lambdaQuery</tspan><tspan fill="#9aa0ab">(</tspan><tspan fill="#156686">StRadarRain</tspan><tspan fill="#9aa0ab">.</tspan><tspan fill="#a43e3a">class</tspan><tspan fill="#9aa0ab">)</tspan><tspan fill="#9aa0ab">;</tspan></text>
+<text x="56" y="477" xml:space="preserve"><tspan>        </tspan><tspan fill="#a43e3a">let</tspan><tspan> </tspan><tspan fill="#24272e">greeting</tspan><tspan> </tspan><tspan fill="#9aa0ab">=</tspan><tspan> </tspan><tspan fill="#0a59ca">format</tspan><tspan fill="#2563c9">(</tspan><tspan fill="#1d691a">"hello, {name}</tspan><tspan fill="#58309d">\n</tspan><tspan fill="#1d691a">"</tspan><tspan fill="#2563c9">)</tspan><tspan fill="#9aa0ab">;</tspan></text>
 <text x="46" y="477" text-anchor="end" fill="#a4aab5">22</text>
-<text x="56" y="497" xml:space="preserve"><tspan>        </tspan><tspan fill="#24272e">lambdaQuery</tspan><tspan fill="#9aa0ab">.</tspan><tspan fill="#0a59ca">le</tspan><tspan fill="#9aa0ab">(</tspan><tspan fill="#24272e">stRadarRainHisDataDto</tspan><tspan fill="#9aa0ab">.</tspan><tspan fill="#0a59ca">getEndTime</tspan><tspan fill="#9aa0ab">(</tspan><tspan fill="#9aa0ab">)</tspan><tspan> </tspan><tspan fill="#9aa0ab">!</tspan><tspan fill="#9aa0ab">=</tspan><tspan> </tspan><tspan fill="#a43e3a">null</tspan><tspan fill="#9aa0ab">,</tspan><tspan> </tspan><tspan fill="#156686">StRadarRain</tspan><tspan fill="#9aa0ab">:</tspan><tspan fill="#9aa0ab">:</tspan><tspan fill="#24272e">getTm</tspan><tspan fill="#9aa0ab">,</tspan></text>
+<text x="56" y="497" xml:space="preserve"><tspan>        </tspan><tspan fill="#0a59ca">println!</tspan><tspan fill="#2563c9">(</tspan><tspan fill="#1d691a">"{greeting}retries = {}"</tspan><tspan fill="#9aa0ab">,</tspan><tspan> </tspan><tspan fill="#24272e">retries</tspan><tspan fill="#2563c9">)</tspan><tspan fill="#9aa0ab">;</tspan></text>
 <text x="46" y="497" text-anchor="end" fill="#a4aab5">23</text>
-<text x="56" y="517" xml:space="preserve"><tspan>                </tspan><tspan fill="#24272e">stRadarRainHisDataDto</tspan><tspan fill="#9aa0ab">.</tspan><tspan fill="#0a59ca">getEndTime</tspan><tspan fill="#9aa0ab">(</tspan><tspan fill="#9aa0ab">)</tspan><tspan fill="#9aa0ab">)</tspan><tspan fill="#9aa0ab">;</tspan></text>
+<text x="56" y="517" xml:space="preserve"><tspan>        </tspan><tspan fill="#156686">Ok</tspan><tspan fill="#2563c9">(</tspan><tspan fill="#a43e3a">Self</tspan><tspan> </tspan><tspan fill="#0f7480">{</tspan><tspan> </tspan><tspan fill="#7e2166">name</tspan><tspan fill="#9aa0ab">:</tspan><tspan> </tspan><tspan fill="#24272e">name</tspan><tspan fill="#9aa0ab">.</tspan><tspan fill="#0a59ca">to_string</tspan><tspan fill="#2563c9">(</tspan><tspan fill="#2563c9">)</tspan><tspan fill="#9aa0ab">,</tspan><tspan> </tspan><tspan fill="#7e2166">retries</tspan><tspan fill="#9aa0ab">,</tspan><tspan> </tspan><tspan fill="#7e2166">verbose</tspan><tspan> </tspan><tspan fill="#0f7480">}</tspan><tspan fill="#2563c9">)</tspan></text>
 <text x="46" y="517" text-anchor="end" fill="#a4aab5">24</text>
-<text x="56" y="537" xml:space="preserve"><tspan>        </tspan><tspan fill="#24272e">lambdaQuery</tspan><tspan fill="#9aa0ab">.</tspan><tspan fill="#0a59ca">ge</tspan><tspan fill="#9aa0ab">(</tspan><tspan fill="#24272e">stRadarRainHisDataDto</tspan><tspan fill="#9aa0ab">.</tspan><tspan fill="#0a59ca">getStartTime</tspan><tspan fill="#9aa0ab">(</tspan><tspan fill="#9aa0ab">)</tspan><tspan> </tspan><tspan fill="#9aa0ab">!</tspan><tspan fill="#9aa0ab">=</tspan><tspan> </tspan><tspan fill="#a43e3a">null</tspan><tspan fill="#9aa0ab">,</tspan><tspan> </tspan><tspan fill="#156686">StRadarRain</tspan><tspan fill="#9aa0ab">:</tspan><tspan fill="#9aa0ab">:</tspan><tspan fill="#24272e">getTm</tspan><tspan fill="#9aa0ab">,</tspan></text>
+<text x="56" y="537" xml:space="preserve"><tspan>    </tspan><tspan fill="#0f7480">}</tspan></text>
 <text x="46" y="537" text-anchor="end" fill="#a4aab5">25</text>
-<text x="56" y="557" xml:space="preserve"><tspan>                </tspan><tspan fill="#24272e">stRadarRainHisDataDto</tspan><tspan fill="#9aa0ab">.</tspan><tspan fill="#0a59ca">getStartTime</tspan><tspan fill="#9aa0ab">(</tspan><tspan fill="#9aa0ab">)</tspan><tspan fill="#9aa0ab">)</tspan><tspan fill="#9aa0ab">;</tspan></text>
+<text x="56" y="557" xml:space="preserve"><tspan fill="#0f7480">}</tspan></text>
 <text x="46" y="557" text-anchor="end" fill="#a4aab5">26</text>
-<text x="56" y="577" xml:space="preserve"><tspan>        </tspan><tspan fill="#24272e">lambdaQuery</tspan><tspan fill="#9aa0ab">.</tspan><tspan fill="#0a59ca">orderByDesc</tspan><tspan fill="#9aa0ab">(</tspan><tspan fill="#156686">StRadarRain</tspan><tspan fill="#9aa0ab">:</tspan><tspan fill="#9aa0ab">:</tspan><tspan fill="#24272e">getTm</tspan><tspan fill="#9aa0ab">)</tspan><tspan fill="#9aa0ab">;</tspan></text>
+<text x="56" y="577" xml:space="preserve"></text>
 <text x="46" y="577" text-anchor="end" fill="#a4aab5">27</text>
-<text x="56" y="597" xml:space="preserve"><tspan>        </tspan><tspan fill="#a43e3a">return</tspan><tspan> </tspan><tspan fill="#156686">R</tspan><tspan fill="#9aa0ab">.</tspan><tspan fill="#0a59ca">ok</tspan><tspan fill="#9aa0ab">(</tspan><tspan fill="#24272e">stRadarRainService</tspan><tspan fill="#9aa0ab">.</tspan><tspan fill="#0a59ca">list</tspan><tspan fill="#9aa0ab">(</tspan><tspan fill="#24272e">lambdaQuery</tspan><tspan fill="#9aa0ab">)</tspan><tspan fill="#9aa0ab">)</tspan><tspan fill="#9aa0ab">;</tspan></text>
+<text x="56" y="597" xml:space="preserve"><tspan fill="#a43e3a">fn</tspan><tspan> </tspan><tspan fill="#0a59ca">main</tspan><tspan fill="#2563c9">(</tspan><tspan fill="#2563c9">)</tspan><tspan> </tspan><tspan fill="#9aa0ab">-&gt;</tspan><tspan> </tspan><tspan fill="#156686">anyhow</tspan><tspan fill="#9aa0ab">::</tspan><tspan fill="#156686">Result</tspan><tspan fill="#2563c9">&lt;</tspan><tspan fill="#2563c9">&gt;</tspan><tspan fill="#0f7480">{</tspan></text>
 <text x="46" y="597" text-anchor="end" fill="#a4aab5">28</text>
-<text x="56" y="617" xml:space="preserve"><tspan>    </tspan><tspan fill="#9aa0ab">}</tspan></text>
+<text x="56" y="617" xml:space="preserve"><tspan>    </tspan><tspan fill="#a43e3a">let</tspan><tspan> </tspan><tspan fill="#24272e">config</tspan><tspan> </tspan><tspan fill="#9aa0ab">=</tspan><tspan> </tspan><tspan fill="#156686">AppConfig</tspan><tspan fill="#9aa0ab">::</tspan><tspan fill="#0a59ca">new</tspan><tspan fill="#2563c9">(</tspan><tspan fill="#1d691a">"winc"</tspan><tspan fill="#9aa0ab">,</tspan><tspan> </tspan><tspan fill="#58309d">3</tspan><tspan fill="#9aa0ab">,</tspan><tspan> </tspan><tspan fill="#156686">true</tspan><tspan fill="#2563c9">)</tspan><tspan fill="#9aa0ab">?</tspan><tspan fill="#9aa0ab">;</tspan></text>
 <text x="46" y="617" text-anchor="end" fill="#a4aab5">29</text>
+<text x="56" y="637" xml:space="preserve"><tspan>    </tspan><tspan fill="#156686">App</tspan><tspan fill="#9aa0ab">::</tspan><tspan fill="#0a59ca">new</tspan><tspan fill="#2563c9">(</tspan><tspan fill="#24272e">config</tspan><tspan fill="#2563c9">)</tspan><tspan fill="#9aa0ab">.</tspan><tspan fill="#0a59ca">run</tspan><tspan fill="#2563c9">(</tspan><tspan fill="#2563c9">)</tspan></text>
+<text x="46" y="637" text-anchor="end" fill="#a4aab5">30</text>
+<text x="56" y="657" xml:space="preserve"><tspan fill="#0f7480">}</tspan></text>
+<text x="46" y="657" text-anchor="end" fill="#a4aab5">31</text>
 </g>
 </svg>

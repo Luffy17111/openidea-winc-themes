@@ -30,7 +30,7 @@ Winc 编辑器的四套内置配色移植到 OpenIDEA。配色取自 [DEEIX-AI/W
 | **晴昼 Day** | **宣纸 Paper** |
 | ![Winc 晴昼代码颜色](preview/winc-day.svg) | ![Winc 宣纸代码颜色](preview/winc-paper.svg) |
 
-示例为同一段 Java 代码：注解与 doc 标签暖黄、关键字橙、类型青、函数蓝、字符串绿；局部变量与参数用正文色（0.2.720 起），实例字段与注解属性名保留调色板的粉色。图中色值均直接取自 `themes/*.scheme.json` 与 `*.theme.json`。
+示例为参考 [winc.si](https://winc.si) 官网风格的 Rust 示例代码（非真实项目代码），一段代码覆盖全部语义色：关键字与 `self` 橙、类型/内建/命名空间/常量青、函数蓝、字符串绿、转义与数字紫、注解与 doc 标签暖黄、TODO 琥珀、注释灰、括号彩虹色；局部变量与参数用正文色（0.2.720 起），结构体字段与注解属性名（`rename_all`）保留调色板的粉色。图中色值均直接取自 `themes/*.scheme.json` 与 `*.theme.json`。
 
 ## 文件结构
 

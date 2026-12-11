@@ -1,38 +1,38 @@
 # Winc Themes for OpenIDEA
 
-> **非官方移植声明**：本插件为社区移植作品，与 [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) 官方无关联。配色方案的著作权归原作者所有，本项目仅将其移植为 OpenIDEA 主题格式，不主张任何原始权利。
+> **Unofficial port notice**: This plugin is a community port and is not affiliated with the official [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) project. The color schemes are copyrighted by their original authors; this project only ports them to the OpenIDEA theme format and claims no original rights.
 
-Winc 编辑器的四套内置配色移植到 OpenIDEA。配色取自 [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) 官方源码 `crates/winc-app/src/theme/winc.rs`，并依照其 `Palette::build()` 规则派生出完整的界面与语法颜色。
+The four built-in color schemes of the Winc editor, ported to OpenIDEA. The palettes are taken from the official [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) source (`crates/winc-app/src/theme/winc.rs`), with the full set of UI and syntax colors derived according to its `Palette::build()` rules.
 
-## 主题
+## Themes
 
-| ID | 名称 | 明暗 | 窗框 | 卡片底色 | 强调色 |
+| ID | Name | Mode | Window frame | Card background | Accent |
 | --- | --- | --- | --- | --- | --- |
-| `winc-night` | Winc 夜航 (Night) | 深色 | `#15171c` | `#1b1e24` | `#78aef2` |
-| `winc-slate` | Winc 远山 (Slate) | 深色 | `#1e2127` | `#252930` | `#7db2f2` |
-| `winc-day` | Winc 晴昼 (Day) | 浅色 | `#e9ebef` | `#fbfbfc` | `#2b66d2` |
-| `winc-paper` | Winc 宣纸 (Paper) | 浅色 | `#eae6de` | `#f7f4ee` | `#2a62c8` |
+| `winc-night` | Winc Night | Dark | `#15171c` | `#1b1e24` | `#78aef2` |
+| `winc-slate` | Winc Slate | Dark | `#1e2127` | `#252930` | `#7db2f2` |
+| `winc-day` | Winc Day | Light | `#e9ebef` | `#fbfbfc` | `#2b66d2` |
+| `winc-paper` | Winc Paper | Light | `#eae6de` | `#f7f4ee` | `#2a62c8` |
 
-- **夜航**：默认深色，蓝灰炭底。
-- **远山**：夜航的柔和版，岩灰底，明暗反差更小。
-- **晴昼**：默认浅色，略带灰的白底。
-- **宣纸**：晴昼的暖色版，米白纸底、暖灰文字。
+- **Night**: the default dark theme, on a blue-gray charcoal background.
+- **Slate**: a softer Night, on a rocky gray background with lower contrast.
+- **Day**: the default light theme, on a slightly gray-tinted white background.
+- **Paper**: a warm variant of Day, on a beige paper background with warm gray text.
 
-四套配色的正文对比度不低于 7:1，语法色按 OKLCH 保持明度一致、色相分明；Git 新增用偏青绿、删除用偏橙红、冲突用品红。
+All four palettes keep body-text contrast at 7:1 or above; syntax colors hold consistent lightness in OKLCH with clearly separated hues. In Git, additions lean teal-green, deletions lean orange-red, and conflicts use magenta.
 
-## 代码颜色示例
+## Code Color Samples
 
-主题设置完成后（**Settings › Appearance & Behavior › Appearance** 里选 Winc 主题，**Settings › Editor › Color Scheme** 里选对应方案）的实际显示效果，四套如下：
+The actual rendering after the theme is configured (pick the Winc theme under **Settings › Appearance & Behavior › Appearance**, and the matching scheme under **Settings › Editor › Color Scheme**):
 
-| 夜航 Night | 远山 Slate |
+| Night | Slate |
 | --- | --- |
-| ![Winc 夜航代码颜色](preview/winc-night.svg) | ![Winc 远山代码颜色](preview/winc-slate.svg) |
-| **晴昼 Day** | **宣纸 Paper** |
-| ![Winc 晴昼代码颜色](preview/winc-day.svg) | ![Winc 宣纸代码颜色](preview/winc-paper.svg) |
+| ![Winc Night code colors](preview/winc-night.svg) | ![Winc Slate code colors](preview/winc-slate.svg) |
+| **Day** | **Paper** |
+| ![Winc Day code colors](preview/winc-day.svg) | ![Winc Paper code colors](preview/winc-paper.svg) |
 
-示例为参考 [winc.si](https://winc.si) 官网风格的 Rust 示例代码（非真实项目代码），一段代码覆盖全部语义色：关键字与 `self` 橙、类型/内建/命名空间/常量青、函数蓝、字符串绿、转义与数字紫、注解与 doc 标签暖黄、TODO 琥珀、注释灰、括号彩虹色；局部变量与参数用正文色（0.2.720 起），结构体字段与注解属性名（`rename_all`）保留调色板的粉色。图中色值均直接取自 `themes/*.scheme.json` 与 `*.theme.json`。
+The sample is synthetic Rust code in the style of the official [winc.si](https://winc.si) demo (no real project code), and one snippet covers every semantic color: keywords and `self` orange, types/builtins/namespaces/constants teal, functions blue, strings green, escapes and numbers purple, attributes and doc tags warm yellow, TODO amber, comments gray, and rainbow brackets. Local variables and parameters use the editor foreground (since 0.2.720), while struct fields and annotation attribute names keep the palette's pink. Every color in the images is taken directly from `themes/*.scheme.json` and `*.theme.json`.
 
-## 文件结构
+## File Layout
 
 ```
 openidea-winc-themes/
@@ -41,16 +41,16 @@ openidea-winc-themes/
 ├── LICENSE
 ├── .gitignore
 ├── icons/
-│   ├── icon.svg                # 浅色 UI 插件图标
-│   └── icon_dark.svg           # 深色 UI 插件图标
+│   ├── icon.svg                # plugin icon for the light UI
+│   └── icon_dark.svg           # plugin icon for the dark UI
 ├── preview/
-│   ├── winc-night.svg          # 夜航 · 代码颜色示例
-│   ├── winc-slate.svg          # 远山 · 代码颜色示例
-│   ├── winc-day.svg            # 晴昼 · 代码颜色示例
-│   └── winc-paper.svg          # 宣纸 · 代码颜色示例
+│   ├── winc-night.svg          # Night · code color sample
+│   ├── winc-slate.svg          # Slate · code color sample
+│   ├── winc-day.svg            # Day · code color sample
+│   └── winc-paper.svg          # Paper · code color sample
 └── themes/
-    ├── winc-night.theme.json     # 夜航 · 界面配色
-    ├── winc-night.scheme.json    # 夜航 · 编辑器配色方案
+    ├── winc-night.theme.json     # Night · UI palette
+    ├── winc-night.scheme.json    # Night · editor color scheme
     ├── winc-slate.theme.json
     ├── winc-slate.scheme.json
     ├── winc-day.theme.json
@@ -59,11 +59,11 @@ openidea-winc-themes/
     └── winc-paper.scheme.json
 ```
 
-每套主题由两个文件组成：`.theme.json` 定义界面 token（表面、边框、文字、强调色、VCS、标签页等），`.scheme.json` 定义编辑器 token（语法高亮、光标、选区、缩进线、ANSI 终端色等）。
+Each theme consists of two files: `.theme.json` defines the UI tokens (surfaces, borders, text, accents, VCS, tabs, etc.), and `.scheme.json` defines the editor tokens (syntax highlighting, caret, selection, indent guides, ANSI terminal colors, etc.).
 
-## 配色映射
+## Color Mapping
 
-Winc 的基础 token 与 OpenIDEA token 的对应关系：
+Correspondence between Winc base tokens and OpenIDEA tokens:
 
 | Winc token | OpenIDEA token |
 | --- | --- |
@@ -76,11 +76,11 @@ Winc 的基础 token 与 OpenIDEA token 的对应关系：
 | `gutter[0..1]` | `--fg-line-number`, `--fg-line-number-current` |
 | `error` / `warning` | `--danger` / `--warning` |
 | `git[0..3]` | `--vcs-modified`, `--vcs-added`, `--vcs-deleted`, `--vcs-conflict` |
-| `syntax[0..9]` | `--syn-*` 语法 token |
-| `ansi[0..15]` | `--ansi-*` 与 `--terminal-ansi-*` |
+| `syntax[0..9]` | `--syn-*` syntax tokens |
+| `ansi[0..15]` | `--ansi-*` and `--terminal-ansi-*` |
 
-透明度、悬停态、选中态、标签页、差异底色等派生色均按 Winc `Palette::build()` 的叠色比例计算，不使用近似值。
+Derived colors such as opacity, hover and selected states, tabs, and diff backgrounds are all computed with the same blend ratios as Winc's `Palette::build()` — no approximations.
 
 ## License
 
-GPL-3.0-or-later，与上游 Winc 一致。详见 [LICENSE](LICENSE)。
+GPL-3.0-or-later, matching upstream Winc. See [LICENSE](LICENSE) for details.

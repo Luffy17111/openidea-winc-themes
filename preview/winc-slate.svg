@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="674" viewBox="0 0 760 674">
 <rect width="100%" height="100%" fill="#252930"/>
 <rect width="100%" height="30" fill="#1e2127"/>
-<text x="16" y="20" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#ced3db">Winc 远山 (Slate) · main.rs</text>
+<text x="16" y="20" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#ced3db">Winc Slate · main.rs</text>
 <g font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13">
 <text x="56" y="57" xml:space="preserve"><tspan fill="#8a92a0">//! Example config service.</tspan></text>
 <text x="46" y="57" text-anchor="end" fill="#575e6b">1</text>

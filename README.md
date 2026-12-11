@@ -26,9 +26,9 @@ The actual rendering after the theme is configured (pick the Winc theme under **
 
 | Night | Slate |
 | --- | --- |
-| ![Winc Night code colors](preview/winc-night.svg) | ![Winc Slate code colors](preview/winc-slate.svg) |
+| ![Winc Night code colors](https://cdn.jsdelivr.net/gh/Luffy17111/openidea-winc-themes@main/preview/winc-night.svg) | ![Winc Slate code colors](https://cdn.jsdelivr.net/gh/Luffy17111/openidea-winc-themes@main/preview/winc-slate.svg) |
 | **Day** | **Paper** |
-| ![Winc Day code colors](preview/winc-day.svg) | ![Winc Paper code colors](preview/winc-paper.svg) |
+| ![Winc Day code colors](https://cdn.jsdelivr.net/gh/Luffy17111/openidea-winc-themes@main/preview/winc-day.svg) | ![Winc Paper code colors](https://cdn.jsdelivr.net/gh/Luffy17111/openidea-winc-themes@main/preview/winc-paper.svg) |
 
 The sample is synthetic Rust code in the style of the official [winc.si](https://winc.si) demo (no real project code), and one snippet covers every semantic color: keywords and `self` orange, types/builtins/namespaces/constants teal, functions blue, strings green, escapes and numbers purple, attributes and doc tags warm yellow, TODO amber, comments gray, and rainbow brackets. Local variables and parameters use the editor foreground (since 0.2.720), while struct fields and annotation attribute names keep the palette's pink. Every color in the images is taken directly from `themes/*.scheme.json` and `*.theme.json`.
 
